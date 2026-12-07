@@ -24,7 +24,7 @@ term <- read_csv("data/current-council-terms.csv")
 council <- read_csv("data/council.csv") 
   
 current_council <- council |> 
-  filter(year == 2026) |> 
+  filter(year == 2027) |> 
   select(-year) |> 
   left_join(term, by = "name") |> 
   mutate(term = ifelse(term_start==term_end,
