@@ -44,7 +44,7 @@ Note: this is not the complete record, it has been recreated from historical reg
 
 ```{r}
 past_council <- council  |> 
-  filter(year < 2026)
+  filter(year < 2027)
 # |>
 #   filter(!paste0(name, position) %in% paste0(current_council$Name, current_council$Position))
 
